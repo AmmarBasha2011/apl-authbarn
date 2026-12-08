@@ -1,0 +1,20 @@
+{
+  "name": "authbarn",
+  "package": "AuthBarn",
+  "version": "1.0.0",
+  "title": "مكتبة authbarn — مكتبة AuthBarn للغة APL للغة APL",
+  "description": "مكتبة AuthBarn للغة APL. كلمات عربية للغة APL تلف حزمة AuthBarn.",
+  "entry": "authbarn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "AuthBarn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "authbarn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-authbarn"
+}
