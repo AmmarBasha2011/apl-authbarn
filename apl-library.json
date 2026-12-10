@@ -3,7 +3,7 @@
  "package": "AuthBarn",
  "version": "1.0.0",
  "title": "مكتبة authbarn للغة APL",
- "description": "مكتبة AuthBarn للغة APL. كلمات عربية للغة APL تلف حزمة AuthBarn.",
+ "description": "مصادقة المستخدمين وإدارة الأدوار بأسماء عربية: حفظ بيانات الدخول في البيئة وتهيئة القاعدة.",
  "entry": "authbarn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
